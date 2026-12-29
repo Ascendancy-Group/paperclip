@@ -14,3 +14,4 @@ allowBuilds:
 # scripts/__tests__/pnpm-overrides-sync.test.mjs keeps the two equal.
 overrides:
   "@daytonaio/sdk>tar": "8.1.10"
+  vite: '8.2.6'
