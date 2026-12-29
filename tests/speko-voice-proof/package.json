@@ -18,6 +18,6 @@
   "devDependencies": {
     "@livekit/rtc-node": "1.0.0",
     "@spekoai/client": "0.0.13",
-    "esbuild": "0.25.12"
+    "esbuild": "0.25.0"
   }
 }

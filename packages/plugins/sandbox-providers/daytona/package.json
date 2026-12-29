@@ -55,6 +55,7 @@
   "devDependencies": {
     "@types/node": "^24.0.0",
     "typescript": "^7.0.2",
+    "vite": "8.2.6",
     "vitest": "^5.1.1"
   },
   "engines": {
@@ -62,7 +63,9 @@
   },
   "pnpm": {
     "overrides": {
-      "@daytonaio/sdk>tar": "8.1.10"
+      "@daytonaio/sdk>tar": "8.1.10",
+      "vite@8": "8.2.6",
+      "vite": "8.2.6"
     }
   }
 }

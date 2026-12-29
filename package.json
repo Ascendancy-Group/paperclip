@@ -101,7 +101,7 @@
     "@playwright/test": "^1.62.1",
     "agentmail": "^0.5.61",
     "cross-env": "^10.1.0",
-    "esbuild": "^0.28.2",
+    "esbuild": "^0.25.0",
     "oxc-parser": "0.127.0",
     "typescript": "^7.0.2",
     "vitest": "^5.0.3",
@@ -148,10 +148,10 @@
       "react-router-dom@>=7.0.0 <7.18.5": "^7.18.5",
       "proxy-addr@<2.0.8": "^2.0.8",
       "path-to-regexp@>=8.0.0 <8.4.0": "^8.4.0",
-      "fast-uri@>=3.0.0 <3.1.7": "^3.1.7",
+      "fast-uri@>=3.0.0 <3.1.7": "3.1.9",
       "cross-spawn@>=7.0.0 <7.1.1": "^7.1.1",
       "source-map-js@<1.2.2": "^1.2.2",
-      "hono@<4.13.16": "^4.13.16",
+      "hono@<4.13.16": "4.13.26",
       "@hono/node-server@>=2.0.0 <2.1.6": "^2.1.6",
       "fast-copy@>=4.0.0 <4.1.0": "^4.1.0",
       "ip-address@>=10.0.0 <10.7.4": "^10.7.4",
@@ -159,7 +159,14 @@
       "ws@>=8.0.0 <9.0.0": "8.23.1",
       "@azure/msal-node@<7.1.0": "^7.1.0",
       "form-data@>=4.0.0 <4.0.6": "^4.0.6",
-      "better-auth>drizzle-kit": "-"
+      "better-auth>drizzle-kit": "-",
+      "axios@1": "^1.22.0",
+      "es-toolkit@1": "^1.53.1",
+      "postcss-selector-parser@6": "^6.1.6",
+      "semver@7": "^7.8.6",
+      "katex@0.16": "^0.18.2",
+      "uuid@10": "^11.1.1",
+      "esbuild@0.18": "^0.25.0"
     }
   }
 }
