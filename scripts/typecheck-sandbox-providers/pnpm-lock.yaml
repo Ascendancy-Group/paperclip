@@ -62,7 +62,7 @@ importers:
     dependencies:
       tar:
         specifier: 8.2.3
-        version: 8.2.3
+        version: 8.2.4
     devDependencies:
       '@types/node':
         specifier: ^24.0.0
@@ -1494,6 +1494,10 @@ packages:
     resolution: {integrity: sha512-we+Kl9CewW7UKfWyucbG0RaTM19pAroyV7nb1+/nW39rv04rj3Re08IAdsSACxGDbQLWbwTDuToWT0nWVJHBeQ==}
     engines: {node: '>=22'}
 
+  tar@8.2.4:
+    resolution: {integrity: sha512-AuMVS/ogNu+hQOm99w0Xp5ploZmO7EbPxXEV7hwy3E5IWj5eRdoO8CaXRdHHhascsTVN7DcGrVTb/YWpOajjiw==}
+    engines: {node: '>=22'}
+
   teex@1.0.1:
     resolution: {integrity: sha512-eYE6iEI62Ni1H8oIa7KlDU6uQBtqr4Eajni3wX7rpfXD8ysFx8z0+dri+KWEPWpBsxXfxu58x/0jvTVT1ekOSg==}
 
@@ -2871,6 +2875,8 @@ snapshots:
       yallist: 5.0.0
 
   tar@8.2.3: {}
+
+  tar@8.2.4: {}
 
   teex@1.0.1:
     dependencies:
